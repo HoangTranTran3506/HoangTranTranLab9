@@ -3,6 +3,10 @@
     <string name="app_logo">App Logo</string>
     <string name="purpose">Design Navigation Drawer App</string>
     <string name="full_name">by Hoang Tran Tran - N01613506</string>
-
-
+    <string name="name">Hoang Tran Tran - N01613506</string>
+    <string name="mail">n01613506@humber.ca</string>
+    <string name="frag1">Add Course</string>
+    <string name="frag2">Search</string>
+    <string name="navigation_drawer_open">awd</string>
+    <string name="navigation_drawer_close">dwa</string>
 </resources>
