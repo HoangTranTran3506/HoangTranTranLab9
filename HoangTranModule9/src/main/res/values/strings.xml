@@ -12,13 +12,30 @@
     <string name="options">OPTIONS</string>
     <string name="change_mode">Hoa</string>
     <string name="search">Tra</string>
+    <string name="SEARCH">Search</string>
     <string name="link">https://www.google.com/search?q=</string>
     <string name="search_query_cannot_be_empty">Search query cannot be empty</string>
     <string name="blue">#8C9EFF</string>
     <string name="light_purple">#8C9EFF</string>
-    <string name="enter_search_phrase">Enter search phrase...</string>
+    <string name="enter_search_phrase">Enter search phrase…</string>
     <string name="switched_to_light_mode">Switched to Light Mode</string>
     <string name="switched_to_dark_mode">Switched to Dark Mode</string>
-    <string name="ho1angfragmenttag">Ph1ucFragmentTag</string>
+    <string name="ho1angfragmenttag">ho1angFragmentTag</string>
+    <string name="course_name">Course Name</string>
+    <string name="course_description">Course Description</string>
+    <string name="enter_course_name">Enter Course Name</string>
+    <string name="enter_course_description">Enter Course Description</string>
+    <string name="add">ADD</string>
+    <string name="save">SAVE</string>
+    <string name="delete">DELETE</string>
+    <string name="shared_preferences">shared_preferences</string>
+    <string name="saved_array_list_to_shared_preferences">Saved Array List to Shared preferences.</string>
+    <string name="no_data_to_delete">No data to delete.</string>
+    <string name="all_data_deleted">All data deleted.</string>
+    <string name="courses">courses</string>
+
+
+
+
 
 </resources>

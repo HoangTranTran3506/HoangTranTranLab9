@@ -154,7 +154,7 @@ public class TranActivity9 extends AppCompatActivity {
         buttonContainer.setGravity(Gravity.START); // Aligns the button to the left
 
         Button searchButton = new Button(this);
-        searchButton.setText(R.string.search);
+        searchButton.setText(R.string.SEARCH);
         searchButton.setTextColor(Color.WHITE);
         searchButton.setBackgroundColor(Color.parseColor(getString(R.string.light_purple))); // Light purple
         searchButton.setPadding(40, 20, 40, 20);
