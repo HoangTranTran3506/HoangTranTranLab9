@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/hoa_menu_options"
+        android:title="@string/options"
+        app:showAsAction="always">
+        <menu>
+            <item
+                android:id="@+id/hoa_menu_toggle_mode"
+                android:title="@string/change_mode"
+                android:icon="@drawable/change_mode"
+                app:showAsAction="ifRoom" />
+            <item
+                android:id="@+id/hoa_menu_search"
+                android:title="@string/search"
+                android:icon="@drawable/search"
+                app:showAsAction="ifRoom" />
+        </menu>
+    </item>
+</menu>
