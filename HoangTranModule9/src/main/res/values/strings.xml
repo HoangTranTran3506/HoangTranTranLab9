@@ -33,6 +33,8 @@
     <string name="no_data_to_delete">No data to delete.</string>
     <string name="all_data_deleted">All data deleted.</string>
     <string name="courses">courses</string>
+    <string name="theme_prefs">theme_prefs</string>
+    <string name="dark_mode">dark_mode</string>
 
 
 
