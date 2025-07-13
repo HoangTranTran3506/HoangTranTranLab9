@@ -10,8 +10,8 @@
     <string name="navigation_drawer_open">awd</string>
     <string name="navigation_drawer_close">dwa</string>
     <string name="options">OPTIONS</string>
-    <string name="change_mode">Toggle Mode</string>
-    <string name="search">Search</string>
+    <string name="change_mode">Hoa</string>
+    <string name="search">Tra</string>
     <string name="link">https://www.google.com/search?q=</string>
     <string name="search_query_cannot_be_empty">Search query cannot be empty</string>
     <string name="blue">#8C9EFF</string>
