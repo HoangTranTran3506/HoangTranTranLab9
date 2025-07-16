@@ -1,0 +1,73 @@
+<!-- Hoang Tran Tran - N01613506 -->
+<resources>
+    <string name="app_name">HoangTranLab9</string>
+    <string name="app_logo">Logo de lapplication</string>
+    <string name="purpose">Application de tiroir de navigation de conception</string>
+    <string name="full_name">par Hoang Tran Tran - N01613506</string>
+    <string name="name">Hoang Tran Tran - N01613506</string>
+    <string name="mail">n01613506@humber.ca</string>
+    <string name="frag1">Ajouter un cours</string>
+    <string name="frag2">Ajouter un fichier</string>
+    <string name="navigation_drawer_open">awd</string>
+    <string name="navigation_drawer_close">dwa</string>
+    <string name="options">OPTIONS</string>
+    <string name="change_mode">Hoa</string>
+    <string name="search">Tra</string>
+    <string name="SEARCH">Recherche</string>
+    <string name="link">https://www.google.com/search?q=</string>
+    <string name="search_query_cannot_be_empty">La requête de recherche ne peut pas être vide</string>
+    <string name="blue">#8C9EFF</string>
+    <string name="light_purple">#8C9EFF</string>
+    <string name="enter_search_phrase">Saisissez lexpression de recherche…</string>
+    <string name="switched_to_light_mode">Passé en mode clair</string>
+    <string name="switched_to_dark_mode">Passé en mode sombre</string>
+    <string name="ho1angfragmenttag">ho1angFragmentTag</string>
+    <string name="course_name">Nom du cours</string>
+    <string name="course_description">Description du cours</string>
+    <string name="enter_course_name">Entrez le nom du cours</string>
+    <string name="enter_course_description">Entrez la description du cours</string>
+    <string name="add">AJOUTER</string>
+    <string name="save">SAUVEGARDER</string>
+    <string name="delete">SUPPRIMER</string>
+    <string name="shared_preferences">préférences_partagées</string>
+    <string name="saved_array_list_to_shared_preferences">Liste de tableaux enregistrée dans les préférences partagées.</string>
+    <string name="no_data_to_delete">Aucune donnée à supprimer.</string>
+    <string name="all_data_deleted">Toutes les données supprimées.</string>
+    <string name="courses">cours</string>
+    <string name="theme_prefs">préférences_thème</string>
+    <string name="dark_mode">mode_sombre</string>
+    <string name="file_name">Nom de fichier</string>
+    <string name="persistent_file">FICHIER PERSISTANT</string>
+    <string name="cache_file">FICHIER CACHE</string>
+    <string name="create_file">Créer un fichier</string>
+    <string name="delete_file">Supprimer le fichier</string>
+    <string name="file_content">Contenu du fichier</string>
+    <string name="write_file">Écrire dans le fichier</string>
+    <string name="read_file">Lire le fichier</string>
+    <string name="enter_content">Entrez quelques textes</string>
+    <string name="file_list">Liste des fichiers</string>
+    <string name="file_created">"Fichier créé : "</string>
+    <string name="file_creation_failed">Échec de la création du fichier</string>
+    <string name="file_already_exists">Le fichier existe déjà</string>
+    <string name="file_name_missing">Nom du fichier manquant</string>
+    <string name="file_not_found_in_selected_storage">Fichier non trouvé dans le stockage sélectionné</string>
+    <string name="file_name_or_content_missing">Nom de fichier ou contenu manquant</string>
+    <string name="file_written">Fichier écrit</string>
+    <string name="error_writing_file">Erreur décriture du fichier</string>
+    <string name="error_reading_file">Erreur de lecture du fichier</string>
+    <string name="underline">\n</string>
+    <string name="file_deleted">Fichier supprimé</string>
+    <string name="fileprefs">PréférencesFichier</string>
+    <string name="what">;</string>
+    <string name="filelist">listeFichiers</string>
+    <string name="toggle_button_not_found">Bouton de bascule non trouvé</string>
+    <string name="filewriteerror">ErreurÉcritureFichier</string>
+    <string name="error_writing_file1">"Erreur d'écriture du fichier : "</string>
+    <string name="file_deleted_fail">Échec de la suppression du fichier</string>
+    <string name="error_reading_file1">"Erreur de lecture du fichier : "</string>
+    <string name="filedeleteerror">ErreurSuppressionFichier</string>
+    <string name="failed_to_delete_file">"Échec de la suppression du fichier : "</string>
+    <string name="filereaderror">ErreurLectureFichier</string>
+
+
+</resources>
