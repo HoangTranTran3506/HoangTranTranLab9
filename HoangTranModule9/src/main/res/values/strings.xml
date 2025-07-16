@@ -35,9 +35,38 @@
     <string name="courses">courses</string>
     <string name="theme_prefs">theme_prefs</string>
     <string name="dark_mode">dark_mode</string>
-
-
-
+    <string name="file_name">File Name</string>
+    <string name="persistent_file">PERSISTENT FILE</string>
+    <string name="cache_file">CACHE FILE</string>
+    <string name="create_file">CREATE FILE</string>
+    <string name="delete_file">DELETE FILE</string>
+    <string name="file_content">File Contents</string>
+    <string name="write_file">WRITE FILE</string>
+    <string name="read_file">READ FILE</string>
+    <string name="enter_content">Enter some texts</string>
+    <string name="file_list">File List</string>
+    <string name="file_created">"File created: "</string>
+    <string name="file_creation_failed">File creation failed</string>
+    <string name="file_already_exists">File already exists</string>
+    <string name="file_name_missing">File name missing</string>
+    <string name="file_not_found_in_selected_storage">File not found in selected storage</string>
+    <string name="file_name_or_content_missing">File name or content missing</string>
+    <string name="file_written">File Written</string>
+    <string name="error_writing_file">Error writing file</string>
+    <string name="error_reading_file">Error reading file</string>
+    <string name="underline">\xn</string>
+    <string name="file_deleted">File deleted</string>
+    <string name="fileprefs">FilePrefs</string>
+    <string name="what">;</string>
+    <string name="filelist">fileList</string>
+    <string name="toggle_button_not_found">Toggle button not found</string>
+    <string name="filewriteerror">FileWriteError</string>
+    <string name="error_writing_file1">"Error writing file: "</string>
+    <string name="file_deleted_fail">File deleted fail</string>
+    <string name="error_reading_file1">"Error reading file: "</string>
+    <string name="filedeleteerror">FileDeleteError</string>
+    <string name="failed_to_delete_file">"Failed to delete file: "</string>
+    <string name="filereaderror">FileReadError</string>
 
 
 </resources>
