@@ -55,7 +55,7 @@
     <string name="file_written">File Written</string>
     <string name="error_writing_file">Error writing file</string>
     <string name="error_reading_file">Error reading file</string>
-    <string name="underline">\xn</string>
+    <string name="underline">\n</string>
     <string name="file_deleted">File deleted</string>
     <string name="fileprefs">FilePrefs</string>
     <string name="what">;</string>
