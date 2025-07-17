@@ -37,6 +37,7 @@ public class TranActivity9 extends AppCompatActivity {
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
+
         super.onCreate(savedInstanceState);
         PREFS_NAME = getString(R.string.theme_prefs);
         KEY_THEME = getString(R.string.dark_mode);

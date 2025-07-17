@@ -5,15 +5,13 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".HoangTranSplash"
-    android:background="#99E7DD">
-
+    tools:context=".HoangTranSplash">
     <ImageView
         android:id="@+id/hoa_appLogo"
         android:layout_width="267dp"
         android:layout_height="286dp"
         android:contentDescription="@string/app_logo"
-        android:src="@mipmap/ic_launcher"
+        android:src="@drawable/cookie"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -26,7 +24,7 @@
         android:layout_height="wrap_content"
         android:text="@string/purpose"
         android:textAlignment="center"
-        android:textColor="@color/black"
+        android:textColor="@color/teal_200"
         android:textSize="18sp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
